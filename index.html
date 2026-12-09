@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Omochi</title>
+    <meta name="description" content="Omochi builds open-source humanoid robots for developers." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Geist Mono", monospace;
+        --color-base: #ffffff;
+        --color-ink: #1a1a1a;
+      }
+
+      body {
+        line-height: 1.75;
+      }
+    </style>
+  </head>
+
+  <body class="bg-base text-ink font-sans font-normal antialiased">
+    <main class="mx-auto max-w-4xl px-6 py-24 space-y-16">
+      <h1 class="text-center text-4xl font-bold md:text-6xl">Hello, Robot.</h1>
+
+      <video class="w-full rounded-2xl" src="video.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+
+      <div class="flex flex-col items-center space-y-6">
+        <i data-lucide="bot" class="size-12" aria-hidden="true"></i>
+
+        <p class="text-center text-lg md:text-xl">
+          Omochi builds open-source humanoid robots for developers.
+        </p>
+
+        <a href="https://x.com/omochi_dev" target="_blank" rel="noopener noreferrer" aria-label="Omochi on X" class="transition-opacity hover:opacity-60">
+          <svg class="size-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+          </svg>
+        </a>
+      </div>
+    </main>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
